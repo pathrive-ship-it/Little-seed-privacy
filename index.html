@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小种籽 · Little Seed — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: #FFF8F4;
+            color: #333;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .icon {
+            width: 80px;
+            height: 80px;
+            background: #E8949E;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+            font-size: 36px;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #E8949E;
+            margin-bottom: 6px;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #999;
+        }
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 40px;
+        }
+        .lang-btn {
+            padding: 6px 20px;
+            border-radius: 20px;
+            border: 1.5px solid #E8949E;
+            background: transparent;
+            color: #E8949E;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .lang-btn.active {
+            background: #E8949E;
+            color: white;
+        }
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .section h2 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #E8949E;
+            margin-bottom: 10px;
+        }
+        .section p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #555;
+        }
+        .section a {
+            color: #E8949E;
+            text-decoration: none;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 13px;
+            color: #bbb;
+        }
+        [data-lang] { display: none; }
+        [data-lang].visible { display: block; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="icon">🌱</div>
+        <h1>小种籽 · Little Seed</h1>
+        <p class="subtitle">Privacy Policy · 隐私政策</p>
+    </div>
+
+    <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('zh')">中文</button>
+        <button class="lang-btn" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- 中文 -->
+    <div data-lang="zh" class="visible">
+        <div class="section">
+            <h2>数据存储</h2>
+            <p>所有数据（包括宝宝信息、睡眠记录）仅存储在您的设备本地，不会上传至任何服务器或云端。</p>
+        </div>
+        <div class="section">
+            <h2>数据收集</h2>
+            <p>本应用不收集、不传输任何个人信息，不使用任何第三方分析工具、广告服务或追踪技术。</p>
+        </div>
+        <div class="section">
+            <h2>通知权限</h2>
+            <p>如您选择开启通知权限，所有通知均为本地通知，仅在您的设备上触发，不涉及任何外部服务器。</p>
+        </div>
+        <div class="section">
+            <h2>数据删除</h2>
+            <p>卸载应用即可永久删除所有本地数据。</p>
+        </div>
+        <div class="section">
+            <h2>联系我们</h2>
+            <p>如有任何疑问，请联系：<a href="mailto:pennycbriscoe@gmail.com">pennycbriscoe@gmail.com</a></p>
+        </div>
+        <div class="section">
+            <h2>更新日期</h2>
+            <p>2026 年 4 月</p>
+        </div>
+    </div>
+
+    <!-- English -->
+    <div data-lang="en">
+        <div class="section">
+            <h2>Data Storage</h2>
+            <p>All data (including baby profiles and sleep records) is stored locally on your device only. Nothing is uploaded to any server or cloud service.</p>
+        </div>
+        <div class="section">
+            <h2>Data Collection</h2>
+            <p>This app does not collect, transmit, or share any personal information. We do not use any third-party analytics, advertising, or tracking services.</p>
+        </div>
+        <div class="section">
+            <h2>Notifications</h2>
+            <p>If you choose to enable notifications, all notifications are local and triggered only on your device. No external servers are involved.</p>
+        </div>
+        <div class="section">
+            <h2>Data Deletion</h2>
+            <p>Uninstalling the app will permanently delete all locally stored data.</p>
+        </div>
+        <div class="section">
+            <h2>Contact</h2>
+            <p>If you have any questions, please contact: <a href="mailto:pennycbriscoe@gmail.com">pennycbriscoe@gmail.com</a></p>
+        </div>
+        <div class="section">
+            <h2>Last Updated</h2>
+            <p>April 2026</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        小种籽 · Little Seed &nbsp;·&nbsp; © 2026
+    </div>
+</div>
+
+<script>
+function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('visible', el.dataset.lang === lang);
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.includes(lang === 'zh' ? '中文' : 'English'));
+    });
+}
+</script>
+</body>
+</html>
